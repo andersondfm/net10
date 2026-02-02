@@ -23,7 +23,11 @@ public class ProjectTask : EntityBase
     public Project Project { get; private set; } = null!;
 
     // Private constructor for EF Core
-    private ProjectTask() { }
+    private ProjectTask() 
+    {
+        Title = string.Empty;
+        Description = string.Empty;
+    }
 
     private ProjectTask(string title, string description, TaskPriority priority, Guid projectId, DateTime? dueDate)
     {

@@ -20,7 +20,12 @@ public class Project : AggregateRoot
     public IReadOnlyCollection<ProjectTask> Tasks => _tasks.AsReadOnly();
 
     // Private constructor for EF Core
-    private Project() { }
+    private Project() 
+    {
+        Name = string.Empty;
+        Description = string.Empty;
+        Timeline = null!;
+    }
 
     private Project(string name, string description, DateRange timeline, Guid ownerId)
     {

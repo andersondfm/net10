@@ -14,7 +14,12 @@ public class User : EntityBase
     public bool IsActive { get; private set; }
 
     // Private constructor for EF Core
-    private User() { }
+    private User() 
+    {
+        Name = string.Empty;
+        Email = null!;
+        Role = string.Empty;
+    }
 
     private User(string name, Email email, string role)
     {

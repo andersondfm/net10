@@ -27,7 +27,7 @@ public class EmailTests
     [InlineData("")]
     [InlineData(" ")]
     [InlineData(null)]
-    public void Create_WithEmptyEmail_ShouldThrowException(string invalidEmail)
+    public void Create_WithEmptyEmail_ShouldThrowException(string? invalidEmail)
     {
         // Act & Assert
         var act = () => Email.Create(invalidEmail);
