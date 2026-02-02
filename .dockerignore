@@ -1,0 +1,10 @@
+# See https://aka.ms/containerfastmode to understand how Visual Studio uses this Dockerfile
+
+# Add .dockerignore patterns
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/.git/
+**/logs/
+**/.idea/
