@@ -461,7 +461,7 @@ TaskManagement/
 
 ## 👨‍💻 Autor
 
-**Seu Nome**
+**Anderson Freitas Migloranza**
 
 - Engenheiro de Software | Arquiteto de Soluções
 - 20+ anos de experiência
