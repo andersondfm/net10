@@ -15,7 +15,7 @@ public sealed class Email : ValueObject
         Value = value;
     }
 
-    public static Email Create(string email)
+    public static Email Create(string? email)
     {
         if (string.IsNullOrWhiteSpace(email))
             throw new ArgumentException("Email cannot be empty", nameof(email));

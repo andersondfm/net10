@@ -21,9 +21,6 @@ public static class DependencyInjection
             cfg.AddOpenBehavior(typeof(ValidationBehavior<,>));
         });
 
-        // Register AutoMapper
-        services.AddAutoMapper(assembly);
-
         // Register FluentValidation validators
         services.AddValidatorsFromAssembly(assembly);
 

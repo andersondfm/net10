@@ -1,7 +1,7 @@
 # 🚀 Task Management API - Clean Architecture with .NET 10
 
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com/)
-[![C#](https://img.shields.io/badge/C%23-12.0-239120?style=for-the-badge&logo=c-sharp)](https://docs.microsoft.com/en-us/dotnet/csharp/)
+[![C#](https://img.shields.io/badge/C%23-14.0-239120?style=for-the-badge&logo=c-sharp)](https://docs.microsoft.com/en-us/dotnet/csharp/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 [![Build Status](https://img.shields.io/github/workflow/status/yourusername/task-management-api/CI?style=for-the-badge)](https://github.com/yourusername/task-management-api/actions)
 
@@ -42,7 +42,6 @@ Este projeto demonstra as melhores práticas de desenvolvimento em .NET, criado 
 - ✅ **Unit of Work Pattern** - Gerenciamento de transações
 - ✅ **TDD (Test-Driven Development)** - Testes unitários abrangentes
 - ✅ **Validação com FluentValidation** - Validações declarativas e robustas
-- ✅ **AutoMapper** - Mapeamento objeto-objeto eficiente
 - ✅ **Entity Framework Core** - ORM com suporte a múltiplos bancos
 - ✅ **Swagger/OpenAPI** - Documentação interativa da API
 - ✅ **Serilog** - Logging estruturado
@@ -117,21 +116,20 @@ O projeto segue os princípios de **Clean Architecture**, organizando o código 
 
 ### Core
 - ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet) **.NET 10.0** - Framework principal
-- ![C#](https://img.shields.io/badge/C%23-12.0-239120?logo=c-sharp) **C# 12** - Linguagem de programação
+- ![C#](https://img.shields.io/badge/C%23-14.0-239120?logo=c-sharp) **C# 14** - Linguagem de programação
 
 ### Bibliotecas e Frameworks
-- **MediatR** `12.2.0` - Implementação CQRS
-- **FluentValidation** `11.9.0` - Validações
-- **AutoMapper** `13.0.1` - Object mapping
-- **Entity Framework Core** `10.0` - ORM
-- **Swashbuckle** `7.2.0` - Swagger/OpenAPI
-- **Serilog** `8.0.0` - Logging estruturado
+- **MediatR** `12.5.0` - Implementação CQRS
+- **FluentValidation** `12.1.1` - Validações
+- **Entity Framework Core** `10.0.10` - ORM
+- **Swashbuckle** `10.2.3` - Swagger/OpenAPI
+- **Serilog** `10.0.0` - Logging estruturado
 
 ### Testes
-- **xUnit** `2.9.2` - Framework de testes
-- **FluentAssertions** `6.12.0` - Assertions fluentes
-- **Moq** `4.20.70` - Mocking
-- **Coverlet** `6.0.2` - Code coverage
+- **xUnit** `2.9.3` - Framework de testes
+- **FluentAssertions** `8.10.0` - Assertions fluentes
+- **Moq** `4.20.72` - Mocking
+- **Coverlet** `10.0.1` - Code coverage
 
 ### DevOps
 - **Docker** - Containerização
@@ -178,9 +176,9 @@ O projeto segue os princípios de **Clean Architecture**, organizando o código 
 
 ### Pré-requisitos
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) (preview)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 - [Docker](https://www.docker.com/get-started) (opcional)
-- [Visual Studio 2022](https://visualstudio.microsoft.com/) ou [VS Code](https://code.visualstudio.com/)
+- [Visual Studio 2022](https://visualstudio.microsoft.com/) / [Visual Studio 2026](https://visualstudio.microsoft.com/) ou [VS Code](https://code.visualstudio.com/) / [Cursor](https://cursor.com/)
 
 ### Instalação
 
@@ -356,16 +354,13 @@ O projeto utiliza **GitHub Actions** para CI/CD automático:
 
 ### Pipeline
 
-1. **Build & Test** - Compila e executa testes
+1. **Build & Test** - Compila e executa testes (unitários e integração)
 2. **Code Quality** - Análise de código
-3. **Docker Build** - Cria e publica imagem Docker
 
 ### Configuração
 
-Os seguintes secrets devem ser configurados no GitHub:
+Secrets opcionais no GitHub:
 
-- `DOCKER_USERNAME` - Usuário Docker Hub
-- `DOCKER_PASSWORD` - Senha Docker Hub
 - `CODECOV_TOKEN` - Token Codecov (opcional)
 
 ---
@@ -389,7 +384,7 @@ TaskManagement/
 │   │   │   ├── Tasks/
 │   │   │   └── Users/
 │   │   ├── DTOs/                        # Data Transfer Objects
-│   │   ├── Mappings/                    # AutoMapper Profiles
+│   │   ├── Mappings/                    # Entity ↔ DTO mappers
 │   │   ├── Behaviors/                   # MediatR Behaviors
 │   │   └── DependencyInjection.cs
 │   │
