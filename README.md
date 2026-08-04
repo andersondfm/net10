@@ -3,7 +3,6 @@
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com/)
 [![C#](https://img.shields.io/badge/C%23-14.0-239120?style=for-the-badge&logo=c-sharp)](https://docs.microsoft.com/en-us/dotnet/csharp/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
-[![Build Status](https://img.shields.io/github/workflow/status/yourusername/task-management-api/CI?style=for-the-badge)](https://github.com/yourusername/task-management-api/actions)
 
 > **Uma API REST de alta performance construída com Clean Architecture, Domain-Driven Design (DDD), CQRS, e princípios SOLID**
 
